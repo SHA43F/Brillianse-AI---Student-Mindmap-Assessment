@@ -1,5 +1,7 @@
 # Deploy and share Student Mindmap
 
+For a direct student Overview link, follow [the public synthetic demo update](docs/DIRECT_OVERVIEW.md). The private-code defaults below remain available.
+
 ## Recommended: a private-code demo on Render (free hosting option)
 
 No cloud account or URL has been provisioned for you. The source package includes a ready-to-import `render.yaml` Blueprint. Use a GitHub and Render account you control. Offline synthetic operation does not need an OpenAI API key.

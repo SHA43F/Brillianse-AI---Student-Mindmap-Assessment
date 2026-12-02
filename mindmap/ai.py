@@ -1,14 +1,28 @@
 """Explicit offline fixture provider and real stateless Responses API adapter."""
-import base64, os, json, hashlib
+import base64, os, json, hashlib, io
 from pathlib import Path
 import httpx
+from PIL import Image, ImageOps
 from .contracts import Claim
 
 class OfflineProvider:
     mode='offline'
     def __init__(self, fixtures=None):
         path=Path(__file__).parent.parent/'sample_data'/'fixtures.json'
-        self.fixtures=fixtures if fixtures is not None else json.loads(path.read_text()) if path.exists() else {}
+        self.fixtures=fixtures if fixtures is not None else json.loads(path.read_text(encoding='utf-8')) if path.exists() else {}
+        if fixtures is None:
+            # PNG compression bytes can differ between operating systems. Bind aliases
+            # only to bundled samples already authenticated by the original exact key.
+            for sample_path in path.parent.glob('A[1-9].json'):
+                attempt=json.loads(sample_path.read_text(encoding='utf-8'))['attempts'][0]
+                raw=base64.b64decode(attempt['image_b64'],validate=True)
+                claims=self.fixtures.get(fixture_key(attempt,raw))
+                if claims is None: continue
+                with Image.open(io.BytesIO(raw)) as image:
+                    image.load()
+                    normalized=ImageOps.exif_transpose(image).convert('RGB')
+                    buffer=io.BytesIO(); normalized.save(buffer,format='PNG')
+                self.fixtures[fixture_key(attempt,buffer.getvalue())]=claims
     def analyze(self, attempt, image):
         # Exact byte+question+answer dependency binding: unknown evidence is never fabricated.
         if not image: return [], {'status':'missing_image','mode':self.mode}

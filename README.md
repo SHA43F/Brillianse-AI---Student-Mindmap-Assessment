@@ -2,6 +2,8 @@
 
 An invite-scoped product demonstration for competitive-exam aspirants: ingest completed assessments, interpret optional rough work, track evidence-backed intelligence, generate rule-aware exam plans and review disputed observations. The dashboard is responsive; no editing JSON or copying IDs is needed for the guided workflow.
 
+**Direct Overview update:** See [automatic student access and restart/redeploy instructions](docs/DIRECT_OVERVIEW.md). Local demo opens Overview automatically; hosted access stays private unless explicitly enabled.
+
 **Start here:** [Deployment and sharing guide](DEPLOY.md) · [Original assessment prototype and benchmark documentation](docs/ASSESSMENT_BASELINE.md) · [Current test evidence](evidence/feature_test_run.txt).
 
 ## Run on your computer (no API key)
@@ -21,7 +23,7 @@ Open http://127.0.0.1:8000. Click Student or enter `demo-student`; Reviewer is `
 
 ## 5-minute evaluator journey
 
-1. Sign in as student. Overview starts with no evidence. Click **Load A1** then A2 then A3. Mindmap shows the arithmetic pattern moving from observed to established.
+1. Open the local demo. Overview starts with no evidence. Click **Load A1** then A2 then A3. Mindmap shows the arithmetic pattern moving from observed to established.
 2. Continue samples A4–A6; positive verified examples resolve the weakness. Load A7–A9 to demonstrate recurrence. Or load all remaining samples at once.
 3. Open **Exam strategy**, select your exam rules, generate the plan and click **Compare prompt efficiency**. View actual byte counts and local BPE proxy counts, the compact prompt and whether the deterministic outputs match. The raw baseline is calculated locally, never sent to an LLM.
 4. Open **Assessment feedback**, select A8, view original rough work and dispute the arithmetic observation. A8's offline fixture contains a deliberately incorrect diagnosis. The original written calculation is correct but differs from the submitted answer. Add a corrective note or image if desired. Pending review removes that observation's support.

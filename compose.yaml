@@ -19,6 +19,7 @@ services:
     environment:
       DATABASE_URL: postgresql+psycopg://mindmap:${POSTGRES_PASSWORD:-local-demo-password}@db:5432/mindmap
       DEMO_MODE: ${DEMO_MODE:-1}
+      PUBLIC_STUDENT_DEMO: ${PUBLIC_STUDENT_DEMO:-1}
       AI_MODE: ${AI_MODE:-offline}
       OPENAI_API_KEY: ${OPENAI_API_KEY:-}
       OPENAI_MODEL: ${OPENAI_MODEL:-}

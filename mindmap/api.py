@@ -13,6 +13,7 @@ from .ai import OfflineProvider,LiveProvider
 from .contracts import Assessment,DisputeRequest,ReviewRequest,StrategyRequest
 from .context import build_context,make_prompt,offline_prompt_response,units
 ROOT=Path(__file__).parent.parent
+PUBLIC_STUDENT='public-synthetic-demo'
 
 class LimitBody:
     """Buffer at most 8 MiB, including for chunked requests. Redact input on validation errors."""
@@ -39,7 +40,7 @@ class LimitBody:
 def load_credentials():
     if os.getenv('DEMO_MODE')=='1':
         if os.getenv('RENDER')=='true' or os.getenv('HOSTED_DEMO')=='1': raise RuntimeError('Fixed local demo codes are forbidden for hosted deployments')
-        return {'demo-student':{'student':'student-001','role':'student','actor':'demo-student'},'demo-reviewer':{'student':'student-001','role':'reviewer','actor':'demo-reviewer'},'demo-other':{'student':'student-002','role':'student','actor':'demo-other'}}
+        return {'demo-student':{'student':PUBLIC_STUDENT,'role':'student','actor':'demo-student'},'demo-reviewer':{'student':PUBLIC_STUDENT,'role':'reviewer','actor':'demo-reviewer'},'demo-other':{'student':'student-002','role':'student','actor':'demo-other'}}
     credentials=json.loads(os.getenv('MINDMAP_ACCESS_JSON') or '{}')
     for env,role in [('STUDENT_ACCESS_CODE','student'),('REVIEWER_ACCESS_CODE','reviewer')]:
         code=os.getenv(env)
@@ -56,11 +57,15 @@ def create_app(service=None,credentials=None):
         mode=os.getenv('AI_MODE','offline'); provider=LiveProvider() if mode=='live' else OfflineProvider()
         if mode not in ('live','offline'): raise ValueError('invalid AI_MODE')
         service=Service(engine_for(),os.getenv('ASSET_DIR','assets'),provider)
+    public_demo=os.getenv('PUBLIC_STUDENT_DEMO', '1' if local_demo else '0')=='1'
+    if public_demo and service.provider.mode!='offline':
+        raise RuntimeError('Public student demo requires AI_MODE=offline; disable PUBLIC_STUDENT_DEMO for live access')
+    public_actor={'student':PUBLIC_STUDENT,'role':'student','actor':'public-synthetic-student'}
     # Serialize mutations per scoped workspace in the single-process MVP; no external calls inside DB lock.
-    locks={s:threading.RLock() for s in {v['student'] for v in credentials.values()}}
+    locks={s:threading.RLock() for s in ({v['student'] for v in credentials.values()} | ({PUBLIC_STUDENT} if public_demo else set()))}
     @asynccontextmanager
     async def lifespan(app):
-        if not credentials: raise RuntimeError('Configure access codes or set DEMO_MODE=1 for local synthetic use')
+        if not credentials and not public_demo: raise RuntimeError('Configure access codes or set DEMO_MODE=1 for local synthetic use')
         if service.engine.dialect.name=='sqlite': service.init()
         yield
     app=FastAPI(title='Student Mindmap',version='2.0',lifespan=lifespan,docs_url='/docs' if local_demo else None,redoc_url=None,openapi_url='/openapi.json' if local_demo else None)
@@ -72,6 +77,7 @@ def create_app(service=None,credentials=None):
         response.headers.update({'Cache-Control':'no-store','X-Content-Type-Options':'nosniff','Referrer-Policy':'no-referrer','X-Frame-Options':'DENY','Content-Security-Policy':"default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' blob: data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'"})
         return response
     def actor(authorization:str|None=Header(None)):
+        if authorization is None and public_demo: return public_actor
         if not authorization or not authorization.startswith('Bearer '): raise HTTPException(401,'Enter a valid access code.')
         token=authorization[7:]
         for k,v in credentials.items():
@@ -88,15 +94,19 @@ def create_app(service=None,credentials=None):
     @app.exception_handler(RequestValidationError)
     async def validation(_,exc): return JSONResponse(status_code=422,content={'detail':[{'loc':e['loc'],'msg':e['msg']} for e in exc.errors()]})
     @app.get('/',response_class=HTMLResponse)
-    def home(): return (Path(__file__).parent/'templates'/'dashboard.html').read_text()
+    def home():
+        html=(Path(__file__).parent/'templates'/'dashboard.html').read_text(encoding='utf-8')
+        if public_demo:
+            html=html.replace('<body>', '<body data-public-demo="true">').replace('id="login" class=', 'id="login" hidden class=')
+        return html
     @app.get('/health')
     def health():
         try:
             with service.engine.connect() as c: c.execute(text('SELECT 1'))
         except Exception: return JSONResponse({'status':'unavailable'},503)
-        return {'status':'ok','ai_mode':service.provider.mode,'local_demo':local_demo}
+        return {'status':'ok','ai_mode':service.provider.mode,'local_demo':local_demo,'public_student_demo':public_demo}
     @app.get('/api/session')
-    def session(a=Depends(actor)): return {'role':a['role'],'student_id':a['student'],'ai_mode':service.provider.mode,'synthetic_only':True}
+    def session(a=Depends(actor)): return {'role':a['role'],'student_id':a['student'],'ai_mode':service.provider.mode,'synthetic_only':True,'public_student_demo':public_demo}
     @app.get('/api/profile')
     def profile(a=Depends(actor)): return service.profile(a['student'])
     @app.get('/api/history')
@@ -112,7 +122,7 @@ def create_app(service=None,credentials=None):
         require(a,'student')
         if service.provider.mode!='offline': raise HTTPException(409,'Samples are available in offline mode only.')
         if not 1<=index<=9: raise HTTPException(404,'Sample not found')
-        with locks[a['student']]: return service.ingest(a['student'],Assessment.model_validate_json((ROOT/'sample_data'/f'A{index}.json').read_text()))
+        with locks[a['student']]: return service.ingest(a['student'],Assessment.model_validate_json((ROOT/'sample_data'/f'A{index}.json').read_text(encoding='utf-8')))
     @app.post('/api/strategy')
     def strategy(body:StrategyRequest,a=Depends(actor)):
         require(a,'student')

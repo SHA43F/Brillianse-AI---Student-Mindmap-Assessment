@@ -10,9 +10,9 @@ from mindmap.api import create_app
 from mindmap.db import engine_for
 from mindmap.service import Service
 ROOT=Path(__file__).parents[1]
-HTML=(ROOT/'mindmap/templates/dashboard.html').read_text()
-CSS=(ROOT/'mindmap/static/app.css').read_text()
-JS=(ROOT/'mindmap/static/app.js').read_text()
+HTML=(ROOT/'mindmap/templates/dashboard.html').read_text(encoding='utf-8')
+CSS=(ROOT/'mindmap/static/app.css').read_text(encoding='utf-8')
+JS=(ROOT/'mindmap/static/app.js').read_text(encoding='utf-8')
 
 def run():
     with tempfile.TemporaryDirectory() as tmp:
@@ -38,5 +38,6 @@ def run():
             reviewer,review_errors=page_for('demo-reviewer');expect(reviewer.locator('[data-page="assess"]')).not_to_be_visible();reviewer.locator('[data-page="review"]').click();reviewer.locator('#reviewList .select-case').first.click();reviewer.get_by_role('button',name='View original rough work').click();expect(reviewer.locator('#reviewDetail img')).to_be_visible();reviewer.get_by_role('button',name='View corrective image').click();expect(reviewer.locator('#reviewDetail img')).to_have_count(2);reviewer.locator('#correctionLabel').select_option('ERR_SUBMISSION');reviewer.locator('#claim').fill('Written result differs from submitted answer.');reviewer.locator('#evidence').fill('Compare final line of original solution with submitted answer.');reviewer.locator('#justification').fill('Confirmed written calculation and submission inconsistency.');reviewer.locator('#reviewConfirm').check();reviewer.locator('#reviewForm button').click();expect(reviewer.locator('#message')).to_contain_text('Reviewer decision recorded');expect(reviewer.locator('#versionBadge')).to_have_text('Profile v11');student.locator('#refresh').click();expect(student.locator('#versionBadge')).to_have_text('Profile v11');student.locator('[data-page="mindmap"]').click();expect(student.locator('#revisionList')).to_contain_text('reassessment required (2)');assert not errors and not review_errors,(errors,review_errors)
             student.screenshot(path=str(ROOT/'evidence'/'mindmap_preview.png'),full_page=True)
             browser.close()
+        svc.engine.dispose()  # Release SQLite handles before Windows temporary-directory cleanup.
     print('PASS: Chromium DOM + real FastAPI bridge: student sign-in, 9 samples, strategy comparison, rough work, dispute with corrective image, reviewer correction, refresh and profile reassessment. No page errors. Direct HTTP browser navigation not tested.')
 if __name__=='__main__':run()
