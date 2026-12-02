@@ -1,0 +1,4 @@
+Browser smoke attempt: BLOCKED / NOT EXECUTED SUCCESSFULLY
+Chromium launched using Playwright, but first navigation to the locally running Uvicorn service returned net::ERR_BLOCKED_BY_ADMINISTRATOR.
+No browser UI screenshot or successful browser workflow is claimed. The API-level TestClient checks and Uvicorn HTTP requests succeeded separately.
+Reproduction script: benchmarks/browser_smoke.py (optional, requires Playwright + Chromium; use a fresh demo server).

@@ -1,0 +1,20 @@
+{
+  "sequence": [
+    "A",
+    "B"
+  ],
+  "allocation_seconds": {
+    "A": 540,
+    "B": 540
+  },
+  "review_seconds": 120,
+  "unallocated_seconds": 0,
+  "actions": [
+    "Defer stalled questions and revisit only if time remains.",
+    "Account for wrong-answer penalties; no assumed guessing accuracy.",
+    "Mathematics: use a time-box for stalled attempts; observed residence is not active solving time.",
+    "Mathematics/Algebra: check final arithmetic (established pattern)."
+  ],
+  "personalized": true,
+  "limitations": "Heuristic allocation, no guaranteed score improvement. Missing evidence limits personalization."
+}

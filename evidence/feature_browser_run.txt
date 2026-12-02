@@ -1,0 +1,1 @@
+PASS: Chromium DOM + real FastAPI bridge: student sign-in, 9 samples, strategy comparison, rough work, dispute with corrective image, reviewer correction, refresh and profile reassessment. No page errors. Direct HTTP browser navigation not tested.

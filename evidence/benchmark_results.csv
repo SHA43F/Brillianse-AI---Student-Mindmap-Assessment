@@ -1,0 +1,7 @@
+assessments,baseline_input_tokens,optimized_input_tokens,input_reduction_pct,baseline_history_tokens,optimized_history_tokens,history_reduction_pct,baseline_output_tokens,optimized_output_tokens,baseline_total_tokens,optimized_total_tokens,baseline_prompt_bytes,optimized_prompt_bytes,optimized_history_bytes,baseline_scope_relevance,optimized_scope_relevance,essential_fact_recall,offline_response_exact_match,baseline_local_ms,optimized_local_ms,baseline_hypothetical_cost_usd,optimized_hypothetical_cost_usd
+3,6166,567,90.804,5888,285,95.16,343,343,6509,910,8754,846,409,1.0,1.0,1.0,True,0.1756,0.0422,0.007881,0.002282
+5,7644,567,92.582,7366,285,96.131,343,343,7987,910,11110,846,409,0.6,1.0,1.0,True,0.2089,0.0431,0.009359,0.002282
+20,18700,567,96.968,18422,285,98.453,343,343,19043,910,28718,846,409,0.15,1.0,1.0,True,0.5212,0.0426,0.020415,0.002282
+50,40941,567,98.615,40663,285,99.299,343,343,41284,910,63998,846,409,0.06,1.0,1.0,True,1.1144,0.0452,0.042656,0.002282
+100,78077,567,99.274,77799,285,99.634,343,343,78420,910,122780,846,409,0.03,1.0,1.0,True,2.0085,0.045,0.079792,0.002282
+500,375085,567,99.849,374807,285,99.924,343,343,375428,910,594786,846,409,0.006,1.0,1.0,True,9.485,0.0415,0.3768,0.002282

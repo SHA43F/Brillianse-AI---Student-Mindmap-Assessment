@@ -1,0 +1,24 @@
+{
+  "student_id": "student-001",
+  "version": 0,
+  "totals": {
+    "assessments": 0,
+    "questions": 0,
+    "graded": 0,
+    "correct": 0,
+    "marks": 0.0,
+    "residence_known": 0,
+    "residence_seconds": 0,
+    "unsuccessful_residence_seconds": 0,
+    "missing_images": 0,
+    "timing_conflicts": 0
+  },
+  "patterns": [],
+  "conceptual_mastery": [],
+  "problem_solving_approaches": [],
+  "error_patterns": [],
+  "time_management_patterns": [],
+  "improvement_trends": [],
+  "feedback_effectiveness": [],
+  "execution_mode": "offline"
+}

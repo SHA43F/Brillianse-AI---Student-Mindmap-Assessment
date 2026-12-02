@@ -1,0 +1,146 @@
+{
+  "e2e5138c7aef9f764f944669e0b6b5484a9569330573cb2bfdf14b66d3bbd602": [
+    {
+      "label": "ERR_ARITHMETIC",
+      "polarity": "support",
+      "claim": "Incorrect final division; approach is correct.",
+      "evidence": "8 / 2 = 5",
+      "alternative": null
+    },
+    {
+      "label": "METHOD_FORMULA",
+      "polarity": "support",
+      "claim": "A solving method is demonstrated.",
+      "evidence": "D = 36 - 32 = 4",
+      "alternative": "Factor as (x - 2)(x - 4); larger root is 4."
+    }
+  ],
+  "e3ca243b31386fcca6cb2da3a7f4364ff6ae6deed6ebd1570b1fffb6b7118e44": [
+    {
+      "label": "ERR_ARITHMETIC",
+      "polarity": "support",
+      "claim": "Incorrect final division; approach is correct.",
+      "evidence": "15 / 3 = 6",
+      "alternative": null
+    },
+    {
+      "label": "METHOD_ISOLATION",
+      "polarity": "support",
+      "claim": "A solving method is demonstrated.",
+      "evidence": "3x = 22 - 7",
+      "alternative": "Subtract 7, then divide by 3."
+    }
+  ],
+  "7847b38c65003177530fee50bb7bfaf607142ad3b368d3f072559aaef25bb59e": [
+    {
+      "label": "ERR_ARITHMETIC",
+      "polarity": "support",
+      "claim": "Incorrect final division; approach is correct.",
+      "evidence": "18 / 2 = 10",
+      "alternative": null
+    },
+    {
+      "label": "METHOD_ISOLATION",
+      "polarity": "support",
+      "claim": "A solving method is demonstrated.",
+      "evidence": "(4 - 2)a = 18",
+      "alternative": "Combine like terms and divide by 2."
+    }
+  ],
+  "40e0471f8b5c56a0e3cbde7ddd56f0633c32514fe2e5192e9cfc8a8eb297b143": [
+    {
+      "label": "ERR_ARITHMETIC",
+      "polarity": "counter",
+      "claim": "Correct final division.",
+      "evidence": "15 / 3 = 5",
+      "alternative": null
+    },
+    {
+      "label": "METHOD_SUBSTITUTION",
+      "polarity": "support",
+      "claim": "A solving method is demonstrated.",
+      "evidence": "x + (2x + 2) = 17",
+      "alternative": "Substitute for y and isolate x."
+    }
+  ],
+  "fda110a3ee0c2bfdc6dac0bf35240a610b6f7e7cec2cc2ba6d59aacf3c3b42cc": [
+    {
+      "label": "ERR_ARITHMETIC",
+      "polarity": "counter",
+      "claim": "Correct final division.",
+      "evidence": "42 / 3 = 14",
+      "alternative": null
+    },
+    {
+      "label": "METHOD_CROSS_MULTIPLY",
+      "polarity": "support",
+      "claim": "A solving method is demonstrated.",
+      "evidence": "3x = 42",
+      "alternative": "Cross-multiply and divide by 3."
+    }
+  ],
+  "d4e28d5e038d509300ce8c1d0ba34e908e2aed2a31720d832696b520d1cc9e63": [
+    {
+      "label": "ERR_ARITHMETIC",
+      "polarity": "counter",
+      "claim": "Correct final division.",
+      "evidence": "35 / 5 = 7",
+      "alternative": null
+    },
+    {
+      "label": "METHOD_ISOLATION",
+      "polarity": "support",
+      "claim": "A solving method is demonstrated.",
+      "evidence": "5x - 4 = 31",
+      "alternative": "Add 4, then divide by 5."
+    }
+  ],
+  "0e58436073fd19a03ece74667521ebee6e91aa250ea12c7b2eaef33faf046c4f": [
+    {
+      "label": "ERR_ARITHMETIC",
+      "polarity": "support",
+      "claim": "Incorrect final division; approach is correct.",
+      "evidence": "20 / 4 = 6",
+      "alternative": null
+    },
+    {
+      "label": "METHOD_FORMULA",
+      "polarity": "support",
+      "claim": "A solving method is demonstrated.",
+      "evidence": "x = -b / (2a)",
+      "alternative": "Use -b/(2a)."
+    }
+  ],
+  "8b9755c5d3003f17aa066b6a6217a799ddbf4105bf83c8456277daec8dda8e29": [
+    {
+      "label": "ERR_ARITHMETIC",
+      "polarity": "support",
+      "claim": "Incorrect final division; approach is correct.",
+      "evidence": "42 / 6 = 8",
+      "alternative": null
+    },
+    {
+      "label": "METHOD_ISOLATION",
+      "polarity": "support",
+      "claim": "A solving method is demonstrated.",
+      "evidence": "6r = 42",
+      "alternative": "Divide the product by the known root."
+    }
+  ],
+  "dbcea358603ec692f12979e426c7bae61516069a58dd6870ee904802606faea1": [
+    {
+      "label": "ERR_ARITHMETIC",
+      "polarity": "support",
+      "claim": "Incorrect final division; approach is correct.",
+      "evidence": "20 / 2 = 11",
+      "alternative": null
+    },
+    {
+      "label": "METHOD_ISOLATION",
+      "polarity": "support",
+      "claim": "A solving method is demonstrated.",
+      "evidence": "2x + 1 = 21",
+      "alternative": "Multiply by 3, subtract 1, divide by 2."
+    }
+  ]
+}

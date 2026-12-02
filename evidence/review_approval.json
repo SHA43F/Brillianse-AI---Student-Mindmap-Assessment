@@ -1,0 +1,211 @@
+{
+  "id": "3ceb2133-a06c-4fa5-bf94-9bca69d38531",
+  "status": "approved",
+  "profile": {
+    "student_id": "student-001",
+    "version": 11,
+    "totals": {
+      "assessments": 9,
+      "questions": 9,
+      "graded": 9,
+      "correct": 3,
+      "marks": 6.0,
+      "residence_known": 9,
+      "residence_seconds": 2520,
+      "unsuccessful_residence_seconds": 2160,
+      "missing_images": 0,
+      "timing_conflicts": 0
+    },
+    "patterns": [
+      {
+        "id": "6d0c47040ae5b0fa",
+        "dimension": "error_patterns",
+        "label": "ERR_ARITHMETIC",
+        "scope": "Mathematics/Algebra",
+        "cohort": "timed|free|medium",
+        "state": "reassessment_required",
+        "episode": 2,
+        "eligible": false,
+        "support": 2,
+        "counter": 0,
+        "assessments": 2,
+        "families": 2,
+        "consecutive_counter": 0,
+        "evidence_refs": [
+          "bf2854e5-8de7-48e1-ab7a-090e9f0dd1a7:1",
+          "f9c5541d-37f8-4a2c-80bd-9b3796827b0f:1"
+        ],
+        "last_observed_at": "2026-01-10T00:00:00.000000+00:00"
+      },
+      {
+        "id": "7d95486b2d324783",
+        "dimension": "error_patterns",
+        "label": "ERR_SUBMISSION",
+        "scope": "Mathematics/Algebra",
+        "cohort": "timed|free|medium",
+        "state": "observed",
+        "episode": 1,
+        "eligible": false,
+        "support": 1,
+        "counter": 0,
+        "assessments": 1,
+        "families": 1,
+        "consecutive_counter": 0,
+        "evidence_refs": [
+          "d1198362-174b-45bb-af2d-d08bfb52a83e:2"
+        ],
+        "last_observed_at": "2026-01-09T00:00:00.000000+00:00"
+      },
+      {
+        "id": "411402b9b321ecc4",
+        "dimension": "time_management",
+        "label": "TIME_EXTENDED_UNSUCCESSFUL",
+        "scope": "Mathematics",
+        "cohort": "timed|free|medium",
+        "state": "established",
+        "episode": 2,
+        "eligible": true,
+        "support": 3,
+        "counter": 0,
+        "assessments": 3,
+        "families": 3,
+        "consecutive_counter": 0,
+        "evidence_refs": [
+          "9a8ee11b-7e11-4325-8845-0eec2cbfd3db:1",
+          "8a483d5f-baa6-4305-bb9b-018d43f30443:1",
+          "38cdf54b-fcaf-46fa-a755-d8105807c8aa:1"
+        ],
+        "last_observed_at": "2026-01-10T00:00:00.000000+00:00"
+      }
+    ],
+    "conceptual_mastery": [
+      {
+        "scope": "Mathematics",
+        "cohort": "timed|free|medium",
+        "opportunities": 9,
+        "attempted": 9,
+        "graded": 9,
+        "correct": 3,
+        "accuracy": 0.3333,
+        "median_residence_seconds": 360,
+        "family_count": 9
+      },
+      {
+        "scope": "Mathematics/Algebra",
+        "cohort": "timed|free|medium",
+        "opportunities": 9,
+        "attempted": 9,
+        "graded": 9,
+        "correct": 3,
+        "accuracy": 0.3333,
+        "median_residence_seconds": 360,
+        "family_count": 9
+      }
+    ],
+    "problem_solving_approaches": [
+      {
+        "scope": "Mathematics/Algebra",
+        "cohort": "timed|free|medium",
+        "label": "METHOD_CROSS_MULTIPLY",
+        "observed_attempts": 1,
+        "representativeness": "selected sample only"
+      },
+      {
+        "scope": "Mathematics/Algebra",
+        "cohort": "timed|free|medium",
+        "label": "METHOD_FORMULA",
+        "observed_attempts": 2,
+        "representativeness": "selected sample only"
+      },
+      {
+        "scope": "Mathematics/Algebra",
+        "cohort": "timed|free|medium",
+        "label": "METHOD_ISOLATION",
+        "observed_attempts": 5,
+        "representativeness": "selected sample only"
+      },
+      {
+        "scope": "Mathematics/Algebra",
+        "cohort": "timed|free|medium",
+        "label": "METHOD_SUBSTITUTION",
+        "observed_attempts": 1,
+        "representativeness": "selected sample only"
+      }
+    ],
+    "error_patterns": [
+      {
+        "id": "6d0c47040ae5b0fa",
+        "dimension": "error_patterns",
+        "label": "ERR_ARITHMETIC",
+        "scope": "Mathematics/Algebra",
+        "cohort": "timed|free|medium",
+        "state": "reassessment_required",
+        "episode": 2,
+        "eligible": false,
+        "support": 2,
+        "counter": 0,
+        "assessments": 2,
+        "families": 2,
+        "consecutive_counter": 0,
+        "evidence_refs": [
+          "bf2854e5-8de7-48e1-ab7a-090e9f0dd1a7:1",
+          "f9c5541d-37f8-4a2c-80bd-9b3796827b0f:1"
+        ],
+        "last_observed_at": "2026-01-10T00:00:00.000000+00:00"
+      },
+      {
+        "id": "7d95486b2d324783",
+        "dimension": "error_patterns",
+        "label": "ERR_SUBMISSION",
+        "scope": "Mathematics/Algebra",
+        "cohort": "timed|free|medium",
+        "state": "observed",
+        "episode": 1,
+        "eligible": false,
+        "support": 1,
+        "counter": 0,
+        "assessments": 1,
+        "families": 1,
+        "consecutive_counter": 0,
+        "evidence_refs": [
+          "d1198362-174b-45bb-af2d-d08bfb52a83e:2"
+        ],
+        "last_observed_at": "2026-01-09T00:00:00.000000+00:00"
+      }
+    ],
+    "time_management_patterns": [
+      {
+        "id": "411402b9b321ecc4",
+        "dimension": "time_management",
+        "label": "TIME_EXTENDED_UNSUCCESSFUL",
+        "scope": "Mathematics",
+        "cohort": "timed|free|medium",
+        "state": "established",
+        "episode": 2,
+        "eligible": true,
+        "support": 3,
+        "counter": 0,
+        "assessments": 3,
+        "families": 3,
+        "consecutive_counter": 0,
+        "evidence_refs": [
+          "9a8ee11b-7e11-4325-8845-0eec2cbfd3db:1",
+          "8a483d5f-baa6-4305-bb9b-018d43f30443:1",
+          "38cdf54b-fcaf-46fa-a755-d8105807c8aa:1"
+        ],
+        "last_observed_at": "2026-01-10T00:00:00.000000+00:00"
+      }
+    ],
+    "improvement_trends": [
+      {
+        "pattern_id": "6d0c47040ae5b0fa",
+        "scope": "Mathematics/Algebra",
+        "label": "ERR_ARITHMETIC",
+        "state": "reassessment_required",
+        "episode": 2
+      }
+    ],
+    "feedback_effectiveness": [],
+    "execution_mode": "offline"
+  }
+}

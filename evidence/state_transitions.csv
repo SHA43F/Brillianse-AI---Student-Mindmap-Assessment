@@ -1,0 +1,12 @@
+event,profile_version,arithmetic_state,arithmetic_support,eligible
+A1,1,observed,1,False
+A2,2,observed,2,False
+A3,3,established,3,True
+A4,4,established,3,True
+A5,5,improving,3,True
+A6,6,resolved,3,False
+A7,7,reassessment_required,1,False
+A8,8,reassessment_required,2,False
+A9,9,established,3,True
+dispute A8,10,reassessment_required,2,False
+review approved,11,reassessment_required,2,False

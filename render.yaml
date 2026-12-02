@@ -1,0 +1,22 @@
+# Free, synthetic assessment demo. Persistent disk is not included on Free.
+services:
+  - type: web
+    name: student-mindmap
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python -m mindmap.launch
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.13.5
+      - key: HOSTED_DEMO
+        value: '1'
+      - key: DEMO_MODE
+        value: '0'
+      - key: AI_MODE
+        value: offline
+      - key: STUDENT_ACCESS_CODE
+        generateValue: true
+      - key: REVIEWER_ACCESS_CODE
+        generateValue: true

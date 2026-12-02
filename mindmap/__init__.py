@@ -1,0 +1,1 @@
+"""Student Mindmap assessment prototype."""

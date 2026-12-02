@@ -1,0 +1,36 @@
+{
+  "tokenizer": "Local SentencePiece BPE (800 vocabulary; independent synthetic corpus; NOT provider billing tokens)",
+  "scenario": "Approximately half of synthetic historical attempts are in the relevant subject; three persisted recent records; earlier correct timing evidence; no inferred arithmetic counterevidence.",
+  "rows": [
+    {
+      "assessments": 20,
+      "relevant_attempts": 12,
+      "baseline_input_tokens": 19625,
+      "optimized_input_tokens": 570,
+      "input_reduction_pct": 97.096,
+      "optimized_history_bytes": 413,
+      "essential_fact_recall": 1.0,
+      "offline_response_exact_match": true
+    },
+    {
+      "assessments": 100,
+      "relevant_attempts": 52,
+      "baseline_input_tokens": 83139,
+      "optimized_input_tokens": 572,
+      "input_reduction_pct": 99.312,
+      "optimized_history_bytes": 415,
+      "essential_fact_recall": 1.0,
+      "offline_response_exact_match": true
+    },
+    {
+      "assessments": 500,
+      "relevant_attempts": 252,
+      "baseline_input_tokens": 400953,
+      "optimized_input_tokens": 572,
+      "input_reduction_pct": 99.857,
+      "optimized_history_bytes": 416,
+      "essential_fact_recall": 1.0,
+      "offline_response_exact_match": true
+    }
+  ]
+}

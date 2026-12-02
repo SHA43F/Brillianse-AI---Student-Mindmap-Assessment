@@ -1,0 +1,2 @@
+SQLite upgrade -> downgrade -> upgrade: successful
+PostgreSQL SQL generated in Alembic offline mode; not applied to a running PostgreSQL server.

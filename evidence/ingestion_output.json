@@ -1,0 +1,186 @@
+{
+  "status": "processed",
+  "assessment_id": "45cf76f5-735d-4cb8-ad5b-4d9cb47111c4",
+  "revision": 1,
+  "analysis_coverage": [
+    {
+      "slot": "Q1",
+      "selected": true,
+      "status": "fixture",
+      "mode": "offline"
+    }
+  ],
+  "feedback": [
+    {
+      "slot": "Q1",
+      "correctness": "incorrect",
+      "marks": -1.0,
+      "residence_seconds": 360,
+      "timing_quality": "verified",
+      "observations": [
+        {
+          "id": "a47fce9a-71f4-4270-bea1-d1ba96b6a4e5",
+          "verification": "verified",
+          "label": "ERR_ARITHMETIC",
+          "polarity": "support",
+          "claim": "Incorrect final division; approach is correct.",
+          "evidence": "8 / 2 = 5",
+          "alternative": null
+        },
+        {
+          "id": "3c902b23-3ada-41f0-8132-241c4c3d6bc9",
+          "verification": "verified",
+          "label": "METHOD_FORMULA",
+          "polarity": "support",
+          "claim": "A solving method is demonstrated.",
+          "evidence": "D = 36 - 32 = 4",
+          "alternative": "Factor as (x - 2)(x - 4); larger root is 4."
+        },
+        {
+          "id": "8f26bc39-441c-48f8-a14a-d9438d1c23ee",
+          "verification": "verified",
+          "label": "TIME_EXTENDED_UNSUCCESSFUL",
+          "polarity": "support",
+          "claim": "Residence time and answer outcome meet configured heuristic.",
+          "evidence": "360s; incorrect",
+          "alternative": null
+        }
+      ],
+      "limitation": null
+    }
+  ],
+  "profile": {
+    "student_id": "student-001",
+    "version": 1,
+    "totals": {
+      "assessments": 1,
+      "questions": 1,
+      "graded": 1,
+      "correct": 0,
+      "marks": -1.0,
+      "residence_known": 1,
+      "residence_seconds": 360,
+      "unsuccessful_residence_seconds": 360,
+      "missing_images": 0,
+      "timing_conflicts": 0
+    },
+    "patterns": [
+      {
+        "id": "6d0c47040ae5b0fa",
+        "dimension": "error_patterns",
+        "label": "ERR_ARITHMETIC",
+        "scope": "Mathematics/Algebra",
+        "cohort": "timed|free|medium",
+        "state": "observed",
+        "episode": 1,
+        "eligible": false,
+        "support": 1,
+        "counter": 0,
+        "assessments": 1,
+        "families": 1,
+        "consecutive_counter": 0,
+        "evidence_refs": [
+          "a47fce9a-71f4-4270-bea1-d1ba96b6a4e5:1"
+        ],
+        "last_observed_at": "2026-01-02T00:00:00.000000+00:00"
+      },
+      {
+        "id": "411402b9b321ecc4",
+        "dimension": "time_management",
+        "label": "TIME_EXTENDED_UNSUCCESSFUL",
+        "scope": "Mathematics",
+        "cohort": "timed|free|medium",
+        "state": "observed",
+        "episode": 1,
+        "eligible": false,
+        "support": 1,
+        "counter": 0,
+        "assessments": 1,
+        "families": 1,
+        "consecutive_counter": 0,
+        "evidence_refs": [
+          "8f26bc39-441c-48f8-a14a-d9438d1c23ee:1"
+        ],
+        "last_observed_at": "2026-01-02T00:00:00.000000+00:00"
+      }
+    ],
+    "conceptual_mastery": [
+      {
+        "scope": "Mathematics",
+        "cohort": "timed|free|medium",
+        "opportunities": 1,
+        "attempted": 1,
+        "graded": 1,
+        "correct": 0,
+        "accuracy": 0.0,
+        "median_residence_seconds": 360,
+        "family_count": 1
+      },
+      {
+        "scope": "Mathematics/Algebra",
+        "cohort": "timed|free|medium",
+        "opportunities": 1,
+        "attempted": 1,
+        "graded": 1,
+        "correct": 0,
+        "accuracy": 0.0,
+        "median_residence_seconds": 360,
+        "family_count": 1
+      }
+    ],
+    "problem_solving_approaches": [
+      {
+        "scope": "Mathematics/Algebra",
+        "cohort": "timed|free|medium",
+        "label": "METHOD_FORMULA",
+        "observed_attempts": 1,
+        "representativeness": "selected sample only"
+      }
+    ],
+    "error_patterns": [
+      {
+        "id": "6d0c47040ae5b0fa",
+        "dimension": "error_patterns",
+        "label": "ERR_ARITHMETIC",
+        "scope": "Mathematics/Algebra",
+        "cohort": "timed|free|medium",
+        "state": "observed",
+        "episode": 1,
+        "eligible": false,
+        "support": 1,
+        "counter": 0,
+        "assessments": 1,
+        "families": 1,
+        "consecutive_counter": 0,
+        "evidence_refs": [
+          "a47fce9a-71f4-4270-bea1-d1ba96b6a4e5:1"
+        ],
+        "last_observed_at": "2026-01-02T00:00:00.000000+00:00"
+      }
+    ],
+    "time_management_patterns": [
+      {
+        "id": "411402b9b321ecc4",
+        "dimension": "time_management",
+        "label": "TIME_EXTENDED_UNSUCCESSFUL",
+        "scope": "Mathematics",
+        "cohort": "timed|free|medium",
+        "state": "observed",
+        "episode": 1,
+        "eligible": false,
+        "support": 1,
+        "counter": 0,
+        "assessments": 1,
+        "families": 1,
+        "consecutive_counter": 0,
+        "evidence_refs": [
+          "8f26bc39-441c-48f8-a14a-d9438d1c23ee:1"
+        ],
+        "last_observed_at": "2026-01-02T00:00:00.000000+00:00"
+      }
+    ],
+    "improvement_trends": [],
+    "feedback_effectiveness": [],
+    "execution_mode": "offline"
+  }
+}

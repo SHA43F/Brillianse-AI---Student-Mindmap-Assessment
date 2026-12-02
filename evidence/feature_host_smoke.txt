@@ -1,0 +1,1 @@
+PASS: hosted-mode launcher, Alembic migration, assigned port, HTTP readiness, HTML/JS delivery, scoped student sample ingestion and reviewer read. SQLite loopback; no Render deployment.

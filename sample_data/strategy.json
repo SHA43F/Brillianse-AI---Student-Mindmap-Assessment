@@ -1,0 +1,21 @@
+{
+  "rules": {
+    "duration_seconds": 1200,
+    "navigation": "free",
+    "correct_marks": 4,
+    "wrong_marks": -1,
+    "sections": [
+      {
+        "key": "A",
+        "subject": "Mathematics",
+        "limit_seconds": null
+      },
+      {
+        "key": "B",
+        "subject": "Reasoning",
+        "limit_seconds": null
+      }
+    ]
+  },
+  "historical_budget": 1200
+}

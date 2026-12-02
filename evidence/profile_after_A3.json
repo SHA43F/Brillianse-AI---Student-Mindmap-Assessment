@@ -1,0 +1,149 @@
+{
+  "student_id": "student-001",
+  "version": 3,
+  "totals": {
+    "assessments": 3,
+    "questions": 3,
+    "graded": 3,
+    "correct": 0,
+    "marks": -3.0,
+    "residence_known": 3,
+    "residence_seconds": 1080,
+    "unsuccessful_residence_seconds": 1080,
+    "missing_images": 0,
+    "timing_conflicts": 0
+  },
+  "patterns": [
+    {
+      "id": "6d0c47040ae5b0fa",
+      "dimension": "error_patterns",
+      "label": "ERR_ARITHMETIC",
+      "scope": "Mathematics/Algebra",
+      "cohort": "timed|free|medium",
+      "state": "established",
+      "episode": 1,
+      "eligible": true,
+      "support": 3,
+      "counter": 0,
+      "assessments": 3,
+      "families": 3,
+      "consecutive_counter": 0,
+      "evidence_refs": [
+        "a47fce9a-71f4-4270-bea1-d1ba96b6a4e5:1",
+        "049026aa-5197-49b1-80a3-0b2df484c382:1",
+        "15364c4d-cb8b-4b57-93a2-b9c27338686a:1"
+      ],
+      "last_observed_at": "2026-01-04T00:00:00.000000+00:00"
+    },
+    {
+      "id": "411402b9b321ecc4",
+      "dimension": "time_management",
+      "label": "TIME_EXTENDED_UNSUCCESSFUL",
+      "scope": "Mathematics",
+      "cohort": "timed|free|medium",
+      "state": "established",
+      "episode": 1,
+      "eligible": true,
+      "support": 3,
+      "counter": 0,
+      "assessments": 3,
+      "families": 3,
+      "consecutive_counter": 0,
+      "evidence_refs": [
+        "8f26bc39-441c-48f8-a14a-d9438d1c23ee:1",
+        "1186a77d-188e-4dfa-b5c2-91d6c0813fae:1",
+        "3df90513-b3df-42e8-ab83-d2c20e71ec2b:1"
+      ],
+      "last_observed_at": "2026-01-04T00:00:00.000000+00:00"
+    }
+  ],
+  "conceptual_mastery": [
+    {
+      "scope": "Mathematics",
+      "cohort": "timed|free|medium",
+      "opportunities": 3,
+      "attempted": 3,
+      "graded": 3,
+      "correct": 0,
+      "accuracy": 0.0,
+      "median_residence_seconds": 360,
+      "family_count": 3
+    },
+    {
+      "scope": "Mathematics/Algebra",
+      "cohort": "timed|free|medium",
+      "opportunities": 3,
+      "attempted": 3,
+      "graded": 3,
+      "correct": 0,
+      "accuracy": 0.0,
+      "median_residence_seconds": 360,
+      "family_count": 3
+    }
+  ],
+  "problem_solving_approaches": [
+    {
+      "scope": "Mathematics/Algebra",
+      "cohort": "timed|free|medium",
+      "label": "METHOD_FORMULA",
+      "observed_attempts": 1,
+      "representativeness": "selected sample only"
+    },
+    {
+      "scope": "Mathematics/Algebra",
+      "cohort": "timed|free|medium",
+      "label": "METHOD_ISOLATION",
+      "observed_attempts": 2,
+      "representativeness": "selected sample only"
+    }
+  ],
+  "error_patterns": [
+    {
+      "id": "6d0c47040ae5b0fa",
+      "dimension": "error_patterns",
+      "label": "ERR_ARITHMETIC",
+      "scope": "Mathematics/Algebra",
+      "cohort": "timed|free|medium",
+      "state": "established",
+      "episode": 1,
+      "eligible": true,
+      "support": 3,
+      "counter": 0,
+      "assessments": 3,
+      "families": 3,
+      "consecutive_counter": 0,
+      "evidence_refs": [
+        "a47fce9a-71f4-4270-bea1-d1ba96b6a4e5:1",
+        "049026aa-5197-49b1-80a3-0b2df484c382:1",
+        "15364c4d-cb8b-4b57-93a2-b9c27338686a:1"
+      ],
+      "last_observed_at": "2026-01-04T00:00:00.000000+00:00"
+    }
+  ],
+  "time_management_patterns": [
+    {
+      "id": "411402b9b321ecc4",
+      "dimension": "time_management",
+      "label": "TIME_EXTENDED_UNSUCCESSFUL",
+      "scope": "Mathematics",
+      "cohort": "timed|free|medium",
+      "state": "established",
+      "episode": 1,
+      "eligible": true,
+      "support": 3,
+      "counter": 0,
+      "assessments": 3,
+      "families": 3,
+      "consecutive_counter": 0,
+      "evidence_refs": [
+        "8f26bc39-441c-48f8-a14a-d9438d1c23ee:1",
+        "1186a77d-188e-4dfa-b5c2-91d6c0813fae:1",
+        "3df90513-b3df-42e8-ab83-d2c20e71ec2b:1"
+      ],
+      "last_observed_at": "2026-01-04T00:00:00.000000+00:00"
+    }
+  ],
+  "improvement_trends": [],
+  "feedback_effectiveness": [],
+  "execution_mode": "offline"
+}

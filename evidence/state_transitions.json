@@ -1,0 +1,547 @@
+[
+  {
+    "event": "A1",
+    "version": 1,
+    "patterns": [
+      {
+        "id": "6d0c47040ae5b0fa",
+        "dimension": "error_patterns",
+        "label": "ERR_ARITHMETIC",
+        "scope": "Mathematics/Algebra",
+        "cohort": "timed|free|medium",
+        "state": "observed",
+        "episode": 1,
+        "eligible": false,
+        "support": 1,
+        "counter": 0,
+        "assessments": 1,
+        "families": 1,
+        "consecutive_counter": 0,
+        "evidence_refs": [
+          "a47fce9a-71f4-4270-bea1-d1ba96b6a4e5:1"
+        ],
+        "last_observed_at": "2026-01-02T00:00:00.000000+00:00"
+      },
+      {
+        "id": "411402b9b321ecc4",
+        "dimension": "time_management",
+        "label": "TIME_EXTENDED_UNSUCCESSFUL",
+        "scope": "Mathematics",
+        "cohort": "timed|free|medium",
+        "state": "observed",
+        "episode": 1,
+        "eligible": false,
+        "support": 1,
+        "counter": 0,
+        "assessments": 1,
+        "families": 1,
+        "consecutive_counter": 0,
+        "evidence_refs": [
+          "8f26bc39-441c-48f8-a14a-d9438d1c23ee:1"
+        ],
+        "last_observed_at": "2026-01-02T00:00:00.000000+00:00"
+      }
+    ]
+  },
+  {
+    "event": "A2",
+    "version": 2,
+    "patterns": [
+      {
+        "id": "6d0c47040ae5b0fa",
+        "dimension": "error_patterns",
+        "label": "ERR_ARITHMETIC",
+        "scope": "Mathematics/Algebra",
+        "cohort": "timed|free|medium",
+        "state": "observed",
+        "episode": 1,
+        "eligible": false,
+        "support": 2,
+        "counter": 0,
+        "assessments": 2,
+        "families": 2,
+        "consecutive_counter": 0,
+        "evidence_refs": [
+          "a47fce9a-71f4-4270-bea1-d1ba96b6a4e5:1",
+          "049026aa-5197-49b1-80a3-0b2df484c382:1"
+        ],
+        "last_observed_at": "2026-01-03T00:00:00.000000+00:00"
+      },
+      {
+        "id": "411402b9b321ecc4",
+        "dimension": "time_management",
+        "label": "TIME_EXTENDED_UNSUCCESSFUL",
+        "scope": "Mathematics",
+        "cohort": "timed|free|medium",
+        "state": "observed",
+        "episode": 1,
+        "eligible": false,
+        "support": 2,
+        "counter": 0,
+        "assessments": 2,
+        "families": 2,
+        "consecutive_counter": 0,
+        "evidence_refs": [
+          "8f26bc39-441c-48f8-a14a-d9438d1c23ee:1",
+          "1186a77d-188e-4dfa-b5c2-91d6c0813fae:1"
+        ],
+        "last_observed_at": "2026-01-03T00:00:00.000000+00:00"
+      }
+    ]
+  },
+  {
+    "event": "A3",
+    "version": 3,
+    "patterns": [
+      {
+        "id": "6d0c47040ae5b0fa",
+        "dimension": "error_patterns",
+        "label": "ERR_ARITHMETIC",
+        "scope": "Mathematics/Algebra",
+        "cohort": "timed|free|medium",
+        "state": "established",
+        "episode": 1,
+        "eligible": true,
+        "support": 3,
+        "counter": 0,
+        "assessments": 3,
+        "families": 3,
+        "consecutive_counter": 0,
+        "evidence_refs": [
+          "a47fce9a-71f4-4270-bea1-d1ba96b6a4e5:1",
+          "049026aa-5197-49b1-80a3-0b2df484c382:1",
+          "15364c4d-cb8b-4b57-93a2-b9c27338686a:1"
+        ],
+        "last_observed_at": "2026-01-04T00:00:00.000000+00:00"
+      },
+      {
+        "id": "411402b9b321ecc4",
+        "dimension": "time_management",
+        "label": "TIME_EXTENDED_UNSUCCESSFUL",
+        "scope": "Mathematics",
+        "cohort": "timed|free|medium",
+        "state": "established",
+        "episode": 1,
+        "eligible": true,
+        "support": 3,
+        "counter": 0,
+        "assessments": 3,
+        "families": 3,
+        "consecutive_counter": 0,
+        "evidence_refs": [
+          "8f26bc39-441c-48f8-a14a-d9438d1c23ee:1",
+          "1186a77d-188e-4dfa-b5c2-91d6c0813fae:1",
+          "3df90513-b3df-42e8-ab83-d2c20e71ec2b:1"
+        ],
+        "last_observed_at": "2026-01-04T00:00:00.000000+00:00"
+      }
+    ]
+  },
+  {
+    "event": "A4",
+    "version": 4,
+    "patterns": [
+      {
+        "id": "6d0c47040ae5b0fa",
+        "dimension": "error_patterns",
+        "label": "ERR_ARITHMETIC",
+        "scope": "Mathematics/Algebra",
+        "cohort": "timed|free|medium",
+        "state": "established",
+        "episode": 1,
+        "eligible": true,
+        "support": 3,
+        "counter": 1,
+        "assessments": 3,
+        "families": 3,
+        "consecutive_counter": 1,
+        "evidence_refs": [
+          "a47fce9a-71f4-4270-bea1-d1ba96b6a4e5:1",
+          "049026aa-5197-49b1-80a3-0b2df484c382:1",
+          "15364c4d-cb8b-4b57-93a2-b9c27338686a:1",
+          "4affaee2-5f4f-415b-b65f-d88a1f9dfe1e:1"
+        ],
+        "last_observed_at": "2026-01-05T00:00:00.000000+00:00"
+      },
+      {
+        "id": "411402b9b321ecc4",
+        "dimension": "time_management",
+        "label": "TIME_EXTENDED_UNSUCCESSFUL",
+        "scope": "Mathematics",
+        "cohort": "timed|free|medium",
+        "state": "established",
+        "episode": 1,
+        "eligible": true,
+        "support": 3,
+        "counter": 1,
+        "assessments": 3,
+        "families": 3,
+        "consecutive_counter": 1,
+        "evidence_refs": [
+          "8f26bc39-441c-48f8-a14a-d9438d1c23ee:1",
+          "1186a77d-188e-4dfa-b5c2-91d6c0813fae:1",
+          "3df90513-b3df-42e8-ab83-d2c20e71ec2b:1",
+          "01b1d8e4-1c73-4a82-b382-a8c2fc10a478:1"
+        ],
+        "last_observed_at": "2026-01-05T00:00:00.000000+00:00"
+      }
+    ]
+  },
+  {
+    "event": "A5",
+    "version": 5,
+    "patterns": [
+      {
+        "id": "6d0c47040ae5b0fa",
+        "dimension": "error_patterns",
+        "label": "ERR_ARITHMETIC",
+        "scope": "Mathematics/Algebra",
+        "cohort": "timed|free|medium",
+        "state": "improving",
+        "episode": 1,
+        "eligible": true,
+        "support": 3,
+        "counter": 2,
+        "assessments": 3,
+        "families": 3,
+        "consecutive_counter": 2,
+        "evidence_refs": [
+          "a47fce9a-71f4-4270-bea1-d1ba96b6a4e5:1",
+          "049026aa-5197-49b1-80a3-0b2df484c382:1",
+          "15364c4d-cb8b-4b57-93a2-b9c27338686a:1",
+          "4affaee2-5f4f-415b-b65f-d88a1f9dfe1e:1",
+          "878f72d7-a4f3-4c71-8728-bcc3c6cab62c:1"
+        ],
+        "last_observed_at": "2026-01-06T00:00:00.000000+00:00"
+      },
+      {
+        "id": "411402b9b321ecc4",
+        "dimension": "time_management",
+        "label": "TIME_EXTENDED_UNSUCCESSFUL",
+        "scope": "Mathematics",
+        "cohort": "timed|free|medium",
+        "state": "improving",
+        "episode": 1,
+        "eligible": true,
+        "support": 3,
+        "counter": 2,
+        "assessments": 3,
+        "families": 3,
+        "consecutive_counter": 2,
+        "evidence_refs": [
+          "8f26bc39-441c-48f8-a14a-d9438d1c23ee:1",
+          "1186a77d-188e-4dfa-b5c2-91d6c0813fae:1",
+          "3df90513-b3df-42e8-ab83-d2c20e71ec2b:1",
+          "01b1d8e4-1c73-4a82-b382-a8c2fc10a478:1",
+          "ce575b56-5346-4642-9b75-e3655101873b:1"
+        ],
+        "last_observed_at": "2026-01-06T00:00:00.000000+00:00"
+      }
+    ]
+  },
+  {
+    "event": "A6",
+    "version": 6,
+    "patterns": [
+      {
+        "id": "6d0c47040ae5b0fa",
+        "dimension": "error_patterns",
+        "label": "ERR_ARITHMETIC",
+        "scope": "Mathematics/Algebra",
+        "cohort": "timed|free|medium",
+        "state": "resolved",
+        "episode": 1,
+        "eligible": false,
+        "support": 3,
+        "counter": 3,
+        "assessments": 3,
+        "families": 3,
+        "consecutive_counter": 3,
+        "evidence_refs": [
+          "a47fce9a-71f4-4270-bea1-d1ba96b6a4e5:1",
+          "049026aa-5197-49b1-80a3-0b2df484c382:1",
+          "15364c4d-cb8b-4b57-93a2-b9c27338686a:1",
+          "4affaee2-5f4f-415b-b65f-d88a1f9dfe1e:1",
+          "878f72d7-a4f3-4c71-8728-bcc3c6cab62c:1",
+          "a80b4782-c8c6-460e-8173-be1140931124:1"
+        ],
+        "last_observed_at": "2026-01-07T00:00:00.000000+00:00"
+      },
+      {
+        "id": "411402b9b321ecc4",
+        "dimension": "time_management",
+        "label": "TIME_EXTENDED_UNSUCCESSFUL",
+        "scope": "Mathematics",
+        "cohort": "timed|free|medium",
+        "state": "resolved",
+        "episode": 1,
+        "eligible": false,
+        "support": 3,
+        "counter": 3,
+        "assessments": 3,
+        "families": 3,
+        "consecutive_counter": 3,
+        "evidence_refs": [
+          "8f26bc39-441c-48f8-a14a-d9438d1c23ee:1",
+          "1186a77d-188e-4dfa-b5c2-91d6c0813fae:1",
+          "3df90513-b3df-42e8-ab83-d2c20e71ec2b:1",
+          "01b1d8e4-1c73-4a82-b382-a8c2fc10a478:1",
+          "ce575b56-5346-4642-9b75-e3655101873b:1",
+          "ba13d320-b699-4bf0-b89a-325f6e2a0ae4:1"
+        ],
+        "last_observed_at": "2026-01-07T00:00:00.000000+00:00"
+      }
+    ]
+  },
+  {
+    "event": "A7",
+    "version": 7,
+    "patterns": [
+      {
+        "id": "6d0c47040ae5b0fa",
+        "dimension": "error_patterns",
+        "label": "ERR_ARITHMETIC",
+        "scope": "Mathematics/Algebra",
+        "cohort": "timed|free|medium",
+        "state": "reassessment_required",
+        "episode": 2,
+        "eligible": false,
+        "support": 1,
+        "counter": 0,
+        "assessments": 1,
+        "families": 1,
+        "consecutive_counter": 0,
+        "evidence_refs": [
+          "bf2854e5-8de7-48e1-ab7a-090e9f0dd1a7:1"
+        ],
+        "last_observed_at": "2026-01-08T00:00:00.000000+00:00"
+      },
+      {
+        "id": "411402b9b321ecc4",
+        "dimension": "time_management",
+        "label": "TIME_EXTENDED_UNSUCCESSFUL",
+        "scope": "Mathematics",
+        "cohort": "timed|free|medium",
+        "state": "reassessment_required",
+        "episode": 2,
+        "eligible": false,
+        "support": 1,
+        "counter": 0,
+        "assessments": 1,
+        "families": 1,
+        "consecutive_counter": 0,
+        "evidence_refs": [
+          "9a8ee11b-7e11-4325-8845-0eec2cbfd3db:1"
+        ],
+        "last_observed_at": "2026-01-08T00:00:00.000000+00:00"
+      }
+    ]
+  },
+  {
+    "event": "A8",
+    "version": 8,
+    "patterns": [
+      {
+        "id": "6d0c47040ae5b0fa",
+        "dimension": "error_patterns",
+        "label": "ERR_ARITHMETIC",
+        "scope": "Mathematics/Algebra",
+        "cohort": "timed|free|medium",
+        "state": "reassessment_required",
+        "episode": 2,
+        "eligible": false,
+        "support": 2,
+        "counter": 0,
+        "assessments": 2,
+        "families": 2,
+        "consecutive_counter": 0,
+        "evidence_refs": [
+          "bf2854e5-8de7-48e1-ab7a-090e9f0dd1a7:1",
+          "d1198362-174b-45bb-af2d-d08bfb52a83e:1"
+        ],
+        "last_observed_at": "2026-01-09T00:00:00.000000+00:00"
+      },
+      {
+        "id": "411402b9b321ecc4",
+        "dimension": "time_management",
+        "label": "TIME_EXTENDED_UNSUCCESSFUL",
+        "scope": "Mathematics",
+        "cohort": "timed|free|medium",
+        "state": "reassessment_required",
+        "episode": 2,
+        "eligible": false,
+        "support": 2,
+        "counter": 0,
+        "assessments": 2,
+        "families": 2,
+        "consecutive_counter": 0,
+        "evidence_refs": [
+          "9a8ee11b-7e11-4325-8845-0eec2cbfd3db:1",
+          "8a483d5f-baa6-4305-bb9b-018d43f30443:1"
+        ],
+        "last_observed_at": "2026-01-09T00:00:00.000000+00:00"
+      }
+    ]
+  },
+  {
+    "event": "A9",
+    "version": 9,
+    "patterns": [
+      {
+        "id": "6d0c47040ae5b0fa",
+        "dimension": "error_patterns",
+        "label": "ERR_ARITHMETIC",
+        "scope": "Mathematics/Algebra",
+        "cohort": "timed|free|medium",
+        "state": "established",
+        "episode": 2,
+        "eligible": true,
+        "support": 3,
+        "counter": 0,
+        "assessments": 3,
+        "families": 3,
+        "consecutive_counter": 0,
+        "evidence_refs": [
+          "bf2854e5-8de7-48e1-ab7a-090e9f0dd1a7:1",
+          "d1198362-174b-45bb-af2d-d08bfb52a83e:1",
+          "f9c5541d-37f8-4a2c-80bd-9b3796827b0f:1"
+        ],
+        "last_observed_at": "2026-01-10T00:00:00.000000+00:00"
+      },
+      {
+        "id": "411402b9b321ecc4",
+        "dimension": "time_management",
+        "label": "TIME_EXTENDED_UNSUCCESSFUL",
+        "scope": "Mathematics",
+        "cohort": "timed|free|medium",
+        "state": "established",
+        "episode": 2,
+        "eligible": true,
+        "support": 3,
+        "counter": 0,
+        "assessments": 3,
+        "families": 3,
+        "consecutive_counter": 0,
+        "evidence_refs": [
+          "9a8ee11b-7e11-4325-8845-0eec2cbfd3db:1",
+          "8a483d5f-baa6-4305-bb9b-018d43f30443:1",
+          "38cdf54b-fcaf-46fa-a755-d8105807c8aa:1"
+        ],
+        "last_observed_at": "2026-01-10T00:00:00.000000+00:00"
+      }
+    ]
+  },
+  {
+    "event": "dispute A8",
+    "version": 10,
+    "patterns": [
+      {
+        "id": "6d0c47040ae5b0fa",
+        "dimension": "error_patterns",
+        "label": "ERR_ARITHMETIC",
+        "scope": "Mathematics/Algebra",
+        "cohort": "timed|free|medium",
+        "state": "reassessment_required",
+        "episode": 2,
+        "eligible": false,
+        "support": 2,
+        "counter": 0,
+        "assessments": 2,
+        "families": 2,
+        "consecutive_counter": 0,
+        "evidence_refs": [
+          "bf2854e5-8de7-48e1-ab7a-090e9f0dd1a7:1",
+          "f9c5541d-37f8-4a2c-80bd-9b3796827b0f:1"
+        ],
+        "last_observed_at": "2026-01-10T00:00:00.000000+00:00"
+      },
+      {
+        "id": "411402b9b321ecc4",
+        "dimension": "time_management",
+        "label": "TIME_EXTENDED_UNSUCCESSFUL",
+        "scope": "Mathematics",
+        "cohort": "timed|free|medium",
+        "state": "established",
+        "episode": 2,
+        "eligible": true,
+        "support": 3,
+        "counter": 0,
+        "assessments": 3,
+        "families": 3,
+        "consecutive_counter": 0,
+        "evidence_refs": [
+          "9a8ee11b-7e11-4325-8845-0eec2cbfd3db:1",
+          "8a483d5f-baa6-4305-bb9b-018d43f30443:1",
+          "38cdf54b-fcaf-46fa-a755-d8105807c8aa:1"
+        ],
+        "last_observed_at": "2026-01-10T00:00:00.000000+00:00"
+      }
+    ]
+  },
+  {
+    "event": "review approved",
+    "version": 11,
+    "patterns": [
+      {
+        "id": "6d0c47040ae5b0fa",
+        "dimension": "error_patterns",
+        "label": "ERR_ARITHMETIC",
+        "scope": "Mathematics/Algebra",
+        "cohort": "timed|free|medium",
+        "state": "reassessment_required",
+        "episode": 2,
+        "eligible": false,
+        "support": 2,
+        "counter": 0,
+        "assessments": 2,
+        "families": 2,
+        "consecutive_counter": 0,
+        "evidence_refs": [
+          "bf2854e5-8de7-48e1-ab7a-090e9f0dd1a7:1",
+          "f9c5541d-37f8-4a2c-80bd-9b3796827b0f:1"
+        ],
+        "last_observed_at": "2026-01-10T00:00:00.000000+00:00"
+      },
+      {
+        "id": "7d95486b2d324783",
+        "dimension": "error_patterns",
+        "label": "ERR_SUBMISSION",
+        "scope": "Mathematics/Algebra",
+        "cohort": "timed|free|medium",
+        "state": "observed",
+        "episode": 1,
+        "eligible": false,
+        "support": 1,
+        "counter": 0,
+        "assessments": 1,
+        "families": 1,
+        "consecutive_counter": 0,
+        "evidence_refs": [
+          "d1198362-174b-45bb-af2d-d08bfb52a83e:2"
+        ],
+        "last_observed_at": "2026-01-09T00:00:00.000000+00:00"
+      },
+      {
+        "id": "411402b9b321ecc4",
+        "dimension": "time_management",
+        "label": "TIME_EXTENDED_UNSUCCESSFUL",
+        "scope": "Mathematics",
+        "cohort": "timed|free|medium",
+        "state": "established",
+        "episode": 2,
+        "eligible": true,
+        "support": 3,
+        "counter": 0,
+        "assessments": 3,
+        "families": 3,
+        "consecutive_counter": 0,
+        "evidence_refs": [
+          "9a8ee11b-7e11-4325-8845-0eec2cbfd3db:1",
+          "8a483d5f-baa6-4305-bb9b-018d43f30443:1",
+          "38cdf54b-fcaf-46fa-a755-d8105807c8aa:1"
+        ],
+        "last_observed_at": "2026-01-10T00:00:00.000000+00:00"
+      }
+    ]
+  }
+]

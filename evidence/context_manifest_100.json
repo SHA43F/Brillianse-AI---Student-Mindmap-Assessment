@@ -1,0 +1,35 @@
+{
+  "status": "ok",
+  "history": [
+    {
+      "kind": "stat",
+      "scope": "Mathematics",
+      "cohort": "timed|free|medium",
+      "accuracy": 0.0,
+      "n": 3,
+      "coverage": 1.0,
+      "median_s": 360
+    },
+    {
+      "kind": "pattern",
+      "scope": "Mathematics",
+      "label": "TIME_EXTENDED_UNSUCCESSFUL",
+      "state": "established",
+      "n": 3,
+      "assessments": 3,
+      "ref": "411402b9b321ecc4"
+    },
+    {
+      "kind": "pattern",
+      "scope": "Mathematics/Algebra",
+      "label": "ERR_ARITHMETIC",
+      "state": "established",
+      "n": 3,
+      "assessments": 3,
+      "ref": "6d0c47040ae5b0fa"
+    }
+  ],
+  "history_bytes": 409,
+  "candidate_count": 3,
+  "selected_count": 3
+}

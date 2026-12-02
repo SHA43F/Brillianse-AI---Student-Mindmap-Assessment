@@ -1,0 +1,79 @@
+{
+  "profile_version": 3,
+  "mode": "deterministic",
+  "rules": {
+    "duration_seconds": 1200,
+    "navigation": "free",
+    "correct_marks": 4.0,
+    "wrong_marks": -1.0,
+    "sections": [
+      {
+        "key": "A",
+        "subject": "Mathematics",
+        "limit_seconds": null
+      },
+      {
+        "key": "B",
+        "subject": "Reasoning",
+        "limit_seconds": null
+      }
+    ]
+  },
+  "context": {
+    "status": "ok",
+    "history": [
+      {
+        "kind": "stat",
+        "scope": "Mathematics",
+        "cohort": "timed|free|medium",
+        "accuracy": 0.0,
+        "n": 3,
+        "coverage": 1.0,
+        "median_s": 360
+      },
+      {
+        "kind": "pattern",
+        "scope": "Mathematics",
+        "label": "TIME_EXTENDED_UNSUCCESSFUL",
+        "state": "established",
+        "n": 3,
+        "assessments": 3,
+        "ref": "411402b9b321ecc4"
+      },
+      {
+        "kind": "pattern",
+        "scope": "Mathematics/Algebra",
+        "label": "ERR_ARITHMETIC",
+        "state": "established",
+        "n": 3,
+        "assessments": 3,
+        "ref": "6d0c47040ae5b0fa"
+      }
+    ],
+    "history_bytes": 409,
+    "candidate_count": 3,
+    "selected_count": 3
+  },
+  "prompt": "{\"history\":[{\"accuracy\":0.0,\"cohort\":\"timed|free|medium\",\"coverage\":1.0,\"kind\":\"stat\",\"median_s\":360,\"n\":3,\"scope\":\"Mathematics\"},{\"assessments\":3,\"kind\":\"pattern\",\"label\":\"TIME_EXTENDED_UNSUCCESSFUL\",\"n\":3,\"ref\":\"411402b9b321ecc4\",\"scope\":\"Mathematics\",\"state\":\"established\"},{\"assessments\":3,\"kind\":\"pattern\",\"label\":\"ERR_ARITHMETIC\",\"n\":3,\"ref\":\"6d0c47040ae5b0fa\",\"scope\":\"Mathematics/Algebra\",\"state\":\"established\"}],\"history_type\":\"optimized\",\"instruction\":\"Construct a feasible L2 exam plan. Use only supplied evidence and rules. No unsupported numerical gains. Respect navigation, time and marking. Distinguish uncertainty.\",\"rules\":{\"correct_marks\":4.0,\"duration_seconds\":1200,\"navigation\":\"free\",\"sections\":[{\"key\":\"A\",\"limit_seconds\":null,\"subject\":\"Mathematics\"},{\"key\":\"B\",\"limit_seconds\":null,\"subject\":\"Reasoning\"}],\"wrong_marks\":-1.0}}",
+  "strategy": {
+    "sequence": [
+      "A",
+      "B"
+    ],
+    "allocation_seconds": {
+      "A": 540,
+      "B": 540
+    },
+    "review_seconds": 120,
+    "unallocated_seconds": 0,
+    "actions": [
+      "Defer stalled questions and revisit only if time remains.",
+      "Account for wrong-answer penalties; no assumed guessing accuracy.",
+      "Mathematics: use a time-box for stalled attempts; observed residence is not active solving time.",
+      "Mathematics/Algebra: check final arithmetic (established pattern)."
+    ],
+    "personalized": true,
+    "limitations": "Heuristic allocation, no guaranteed score improvement. Missing evidence limits personalization."
+  },
+  "baseline": null
+}
