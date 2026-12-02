@@ -40,9 +40,9 @@ def run():
                     assert page.goto(base+'/').status==200
                     expect(page.locator('#workspace')).to_be_visible()
                     expect(page.locator('#login')).not_to_be_visible()
-                    expect(page.locator('#pageTitle')).to_have_text('Overview')
+                    expect(page.locator('#pageTitle')).to_have_text('Your current learning signal')
                     expect(page.locator('#roleBadge')).to_have_text('Public synthetic student')
-                    for name in ('session','profile','history','disputes','revisions'):
+                    for name in ('session','profile','history','disputes','revisions','progress'):
                         assert page.request.get(base+'/api/'+name).status==200
                     page.locator('#nextSample').click()
                     expect(page.locator('#versionBadge')).to_have_text('Profile v1')
@@ -61,7 +61,7 @@ def run():
                     expect(page.locator('#roleBadge')).to_have_text('Public synthetic student')
                     page.reload()
                     expect(page.locator('#workspace')).to_be_visible()
-                    expect(page.locator('#pageTitle')).to_have_text('Overview')
+                    expect(page.locator('#pageTitle')).to_have_text('Your current learning signal')
                     assert not errors,errors
                     browser.close()
             finally:

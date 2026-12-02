@@ -4,6 +4,8 @@ An invite-scoped product demonstration for competitive-exam aspirants: ingest co
 
 **Direct Overview update:** See [automatic student access and restart/redeploy instructions](docs/DIRECT_OVERVIEW.md). Local demo opens Overview automatically; hosted access stays private unless explicitly enabled.
 
+**Overview refresh:** See [the reference-style dashboard and A2 improvement update](docs/OVERVIEW_UPDATE.md).
+
 **Start here:** [Deployment and sharing guide](DEPLOY.md) · [Original assessment prototype and benchmark documentation](docs/ASSESSMENT_BASELINE.md) · [Current test evidence](evidence/feature_test_run.txt).
 
 ## Run on your computer (no API key)

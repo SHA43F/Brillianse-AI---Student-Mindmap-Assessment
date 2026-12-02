@@ -11,6 +11,7 @@ from .db import engine_for, attempts, disputes as dispute_table
 from .service import Service,Conflict,NotFound
 from .ai import OfflineProvider,LiveProvider
 from .contracts import Assessment,DisputeRequest,ReviewRequest,StrategyRequest
+from .progress import summarize_progress
 from .context import build_context,make_prompt,offline_prompt_response,units
 ROOT=Path(__file__).parent.parent
 PUBLIC_STUDENT='public-synthetic-demo'
@@ -107,6 +108,15 @@ def create_app(service=None,credentials=None):
         return {'status':'ok','ai_mode':service.provider.mode,'local_demo':local_demo,'public_student_demo':public_demo}
     @app.get('/api/session')
     def session(a=Depends(actor)): return {'role':a['role'],'student_id':a['student'],'ai_mode':service.provider.mode,'synthetic_only':True,'public_student_demo':public_demo}
+    @app.get('/api/progress')
+    def progress(through:str|None=None,a=Depends(actor)):
+        records=service.raw(a['student'])
+        if through is not None:
+            selected=next((r for r in records if r['external_id']==through),None)
+            if selected is None: raise HTTPException(404,'Assessment not found')
+            boundary=(selected['occurred_at'],selected['external_id'])
+            records=[r for r in records if (r['occurred_at'],r['external_id'])<=boundary]
+        return summarize_progress(records)
     @app.get('/api/profile')
     def profile(a=Depends(actor)): return service.profile(a['student'])
     @app.get('/api/history')
@@ -118,11 +128,11 @@ def create_app(service=None,credentials=None):
         require(a,'student')
         with locks[a['student']]: return service.ingest(a['student'],body,replace)
     @app.post('/api/samples/{index}')
-    def sample(index:int,a=Depends(actor)):
+    def sample(index:int,replace:bool=False,a=Depends(actor)):
         require(a,'student')
         if service.provider.mode!='offline': raise HTTPException(409,'Samples are available in offline mode only.')
         if not 1<=index<=9: raise HTTPException(404,'Sample not found')
-        with locks[a['student']]: return service.ingest(a['student'],Assessment.model_validate_json((ROOT/'sample_data'/f'A{index}.json').read_text(encoding='utf-8')))
+        with locks[a['student']]: return service.ingest(a['student'],Assessment.model_validate_json((ROOT/'sample_data'/f'A{index}.json').read_text(encoding='utf-8')),replace)
     @app.post('/api/strategy')
     def strategy(body:StrategyRequest,a=Depends(actor)):
         require(a,'student')

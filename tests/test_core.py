@@ -75,7 +75,10 @@ def test_revision(svc):
     r=svc.ingest('s',Assessment.model_validate(d),replace=True);assert r['revision']==2 and r['profile']['totals']['assessments']==3 and pattern(r['profile'])['support']==2
 def test_expiry(svc):
     seed(svc);r=svc.expire_images('s','2027-01-01T00:00:00+00:00');assert r['expired_images']==3 and pattern(r['profile']) is None
-    assert pattern(r['profile'],'TIME_EXTENDED_UNSUCCESSFUL')['eligible']
+    timing=pattern(r['profile'],'TIME_EXTENDED_UNSUCCESSFUL')
+    # A2 now includes four successful timed follow-ups. Image expiry preserves
+    # both deterministic support and counterevidence, without forcing eligibility.
+    assert timing['support']==3 and timing['counter']==4
 def test_context_relevance_and_budget(svc):
     seed(svc);p=svc.profile('s');r=rules(); x=build_context(p,r,1200)
     assert x['status']=='ok' and x['history_bytes']<=1200 and any(f.get('label')=='ERR_ARITHMETIC' for f in x['history'])

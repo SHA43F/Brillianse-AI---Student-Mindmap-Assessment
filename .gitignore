@@ -10,3 +10,5 @@ data/
 *.sqlite*
 .env.*
 !.env.example
+
+.overview-update-backups/
